@@ -3,9 +3,9 @@
 SELECT	A.[filename] AS [File_name] -- DB data files size
 		, A.fileid AS [File_id]
 		, C.[name] AS File_group
-		, CONVERT(bigint, A.[size]) * 8 / 1024 /1024 AS Total_spece_Gb
-		--, CONVERT(bigint, A.[size]) * 8 / 1024 AS Total_spece_Mb
-		--, CONVERT(bigint, A.[size]) * 8 AS Total_spece_Kb
+		, CONVERT(bigint, A.[size]) * 8 / 1024 /1024 AS Total_space_Gb
+		--, CONVERT(bigint, A.[size]) * 8 / 1024 AS Total_space_Mb
+		--, CONVERT(bigint, A.[size]) * 8 AS Total_space_Kb
 		--, B.unallocated_extent_page_count * 8 / 1024 / 1024 AS Not_alloc_extent_Gb
 		, B.unallocated_extent_page_count * 8 / 1024 AS Not_alloc_extent_Mb
 		--, B.unallocated_extent_page_count * 8 AS Not_alloc_extent_Kb
