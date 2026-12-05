@@ -1,6 +1,7 @@
 --USE Production_DB_name; -- Database dependent
 
 SELECT	OBJECT_NAME(A.[object_id]) AS Table_name -- DB tables size
+		, OBJECT_SCHEMA_NAME(A.[object_id]) as Schem
 		, CASE WHEN A.Index_id = 0 THEN 'HEAP' WHEN A.Index_id = 1 THEN 'CLUSTERED' ELSE '##ERROR##' END AS Index_type
 		, A.Row_count AS [Rows]
 		, (A.Reserved_data + A.Reserved_index) * 8 AS Reserved_all_Kb
